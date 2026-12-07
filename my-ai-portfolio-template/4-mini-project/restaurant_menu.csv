@@ -1,0 +1,53 @@
+item_id,dish_name,cuisine,veg,spice_level,price,allergens
+1,Idli,South Indian,Yes,1,40,none
+2,Plain Dosa,South Indian,Yes,2,60,none
+3,Masala Dosa,South Indian,Yes,2,90,none
+4,Ghee Roast Dosa,South Indian,Yes,3,110,dairy
+5,Pongal,South Indian,Yes,1,70,dairy
+6,Ven Pongal,South Indian,Yes,1,75,dairy
+7,Medu Vada,South Indian,Yes,2,35,none
+8,Sambar Vada,South Indian,Yes,2,55,none
+9,Poori Masala,South Indian,Yes,2,85,none
+10,Uttapam,South Indian,Yes,2,80,none
+11,Onion Uttapam,South Indian,Yes,2,95,none
+12,Curd Rice,South Indian,Yes,1,65,dairy
+13,Lemon Rice,South Indian,Yes,1,60,none
+14,Tomato Rice,South Indian,Yes,2,70,none
+15,Chicken Chettinad,South Indian,No,5,220,none
+16,Chicken 65,South Indian,No,4,180,none
+17,Fish Fry,South Indian,No,4,200,fish
+18,Mutton Biryani,South Indian,No,4,260,none
+19,Chicken Biryani,South Indian,No,3,190,none
+20,Egg Dosa,South Indian,No,2,100,eggs
+21,Veg Fried Rice,Chinese,Yes,2,140,soy
+22,Chicken Fried Rice,Chinese,No,3,180,soy;eggs
+23,Veg Hakka Noodles,Chinese,Yes,3,150,soy;gluten
+24,Chicken Hakka Noodles,Chinese,No,3,190,soy;gluten
+25,Paneer Chilli,Chinese,Yes,4,170,dairy;soy
+26,Gobi Manchurian,Chinese,Yes,3,140,soy;gluten
+27,Veg Manchow Soup,Chinese,Yes,3,90,soy
+28,Hot and Sour Soup,Chinese,Yes,4,100,soy
+29,Spring Rolls,Chinese,Yes,2,120,gluten
+30,Chilli Chicken,Chinese,No,5,210,soy
+31,Schezwan Fried Rice,Chinese,Yes,5,160,soy
+32,Mushroom Noodles,Chinese,Yes,2,155,soy;gluten
+33,Margherita Pizza,Italian,Yes,1,220,dairy;gluten
+34,Farmhouse Pizza,Italian,Yes,2,280,dairy;gluten
+35,Penne Alfredo,Italian,Yes,1,240,dairy;gluten
+36,Arrabbiata Pasta,Italian,Yes,4,210,gluten
+37,Veg Burger,Continental,Yes,2,130,gluten
+38,Grilled Chicken Sandwich,Continental,No,2,190,gluten
+39,French Fries,Continental,Yes,1,80,none
+40,Garlic Bread,Continental,Yes,1,90,dairy;gluten
+41,Greek Salad,Continental,Yes,1,160,dairy
+42,Grilled Paneer,Continental,Yes,2,190,dairy
+43,Chicken Steak,Continental,No,3,320,none
+44,Chocolate Brownie,Dessert,Yes,1,110,dairy;gluten;eggs
+45,Vanilla Ice Cream,Dessert,Yes,1,80,dairy
+46,Gulab Jamun,Dessert,Yes,1,70,dairy;gluten
+47,Fruit Salad,Dessert,Yes,1,90,none
+48,Carrot Halwa,Dessert,Yes,1,100,dairy;nuts
+49,Badam Milk,Beverage,Yes,1,85,dairy;nuts
+50,Fresh Lime Soda,Beverage,Yes,1,60,none
+51,Filter Coffee,Beverage,Yes,1,45,dairy
+52,Mango Lassi,Beverage,Yes,1,95,dairy
