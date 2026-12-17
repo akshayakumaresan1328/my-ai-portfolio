@@ -1,22 +1,46 @@
-# My AI Portfolio
+# My AI Portfoli# Restaurant Menu Recommender (AI-08)
 
-**Name:** 
-**Course:** Generative AI Module
-**Batch / Year:** 
+## Student Details
+- **Name:** akshaya k
+- **Course:** python with data structure
+- **Assignment ID:** AI-08
 
-## About me
-Write 2 to 3 lines about yourself.
+## Project Description
+The Restaurant Menu Recommender is an AI-based application that suggests food items based on customer preferences such as budget, taste, cuisine, vegetarian choice and spice level.
 
-## Skills I learned
-- 
-- 
+## Technologies Used
+- Python
+- Streamlit
+- Groq API
+- Pandas
 
-## My work
-| Day | Folder | What is inside |
-|-----|--------|----------------|
-| 1 | [day1](day1/) | Hallucination log, tool comparison |
-| 2 | [1-prompt-templates](1-prompt-templates/) | 5 best prompts, before and after, score sheet |
-| 3-4 | [2-ai-coding](2-ai-coding/) | Code the AI wrote, a bug I found and fixed |
-| 4 | [3-productivity](3-productivity/) | Summary, email, slide outline |
-| 5 | [4-mini-project](4-mini-project/) | Team project and my role |
-| 5 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed |
+## Features
+- Upload restaurant menu CSV.
+- Validate and display menu data.
+- Enter food preferences.
+- Recommend suitable dishes.
+- Display dish names and prices.
+
+## Dataset
+File: `restaurant_menu.csv`
+
+Columns: item_id, dish_name, cuisine, veg, spice_level, price, allergens.
+
+## Skills Learned
+- Python Programming
+- Generative AI
+- Prompt Engineering
+- Data Handling
+- Streamlit Development
+- API Integration
+
+## How to Run
+
+```bash
+pip install streamlit pandas groq
+streamlit run app.py
+```
+
+## Conclusion
+This project uses Generative AI to provide personalized food recommendations and makes restaurant menu selection easier and faster.
+
